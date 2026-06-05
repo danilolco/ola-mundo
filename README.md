@@ -1,2 +1,2 @@
-# ola-mundo
-Meu primeiro repositório no Github
+# Olá Mundo !
+Meu primeiro repositório no Github. Praticando Git + Github.
